@@ -1,0 +1,16 @@
+# Java
+*.class
+
+# Eclipse
+.metadata/
+.settings/
+
+# Arquivos compilados
+bin/
+target/
+
+# Configurações privadas
+config.properties
+
+# Windows
+Thumbs.db
